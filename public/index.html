@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5"><meta name="description" content="DashQ is an independent shopping discovery demo with AI-assisted product comparisons.">
+  <title>DashQ — Find your everyday mouse</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/" aria-label="DashQ home"><span class="brand-mark">d<span>q</span></span><span>dashq</span></a><div class="top-note"><span class="live-dot"></span> Your next good find starts here</div><a href="#assistant" class="nav-cta">Ask DashQ <span>↗</span></a></header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy"><div class="eyebrow"><span class="sparkle">✳</span> SHOPPING, MADE CLEARER</div><h1>Find the one that<br><span>fits your everyday.</span></h1><p>Explore thoughtful picks, see the trade-offs, and choose with confidence.</p>
+        <form id="search-form" class="search-box" autocomplete="off"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" value="wireless mouse" aria-label="Search demo products" aria-autocomplete="list" aria-controls="suggestions-list"><button type="submit">Search <span>→</span></button><div id="suggestions" class="suggestion-popover" hidden><div class="suggestion-label">SUGGESTED SEARCHES <span>Based on observed autocomplete labels</span></div><ul id="suggestions-list" role="listbox"></ul></div></form>
+        <div class="search-hint"><span>↳</span> Try “quiet”, “travel”, or “Bluetooth”</div>
+      </div><div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div><div class="mouse-illustration"><div class="mouse-top"><div class="mouse-seam"></div><div class="mouse-wheel"></div><div class="mouse-button"></div></div><div class="mouse-shadow"></div></div><div class="art-tag tag-one">A better fit, sooner <span>✳</span></div><div class="art-tag tag-two"><span class="tag-dot"></span> 6 curated picks</div></div>
+    </section>
+    <section class="demo-banner wrap"><span class="demo-icon">i</span><p><strong>Independent demo · Fictional product data</strong><br>DashQ is inspired by observable shopping patterns. It is not an Amazon clone or an official Amazon product.</p><span class="demo-stamp">DEMO DATA</span></section>
+    <section class="results wrap" id="results"><div class="section-heading"><div><div class="eyebrow">A FEW GOOD OPTIONS</div><h2><span id="result-title">Mice</span> <span id="result-count">· 6 picks</span></h2><p>Compare the details that make a difference to your day.</p></div><label class="sort-control">Sort by <select id="sort-select" aria-label="Sort products"><option value="recommended">Recommended</option><option value="price-low">Price: low to high</option><option value="rating">Top rated</option></select></label></div>
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><div>⌕</div><h3>No exact matches</h3><p>Try another word or clear your search to see all demo picks.</p><button id="clear-search" class="text-button">Show all products →</button></div>
+      <div class="compare-dock" id="compare-dock" hidden><div><strong id="compare-count">0 selected</strong><span>Choose up to 3 demo picks to compare</span></div><button id="compare-button">Compare picks <span>→</span></button><button class="dock-clear" id="clear-compare" aria-label="Clear comparison">×</button></div>
+      <div id="comparison" class="comparison" hidden></div>
+    </section>
+    <section class="assistant-section" id="assistant"><div class="assistant-inner wrap"><div class="assistant-intro"><div class="eyebrow"><span class="sparkle">✳</span> A LITTLE HELP, WHEN YOU NEED IT</div><h2>Let’s make the<br><span>choice feel easy.</span></h2><p>Ask about the trade-offs. DashQ can compare the demo specs and ratings to help you find a fit.</p><div class="assistant-proof"><span>✳</span><div><strong>Grounded in the cards above</strong><small>AI answers use only the fictional demo product details.</small></div></div></div>
+        <div class="chat-card"><div class="chat-head"><div class="assistant-avatar">✳</div><div><strong>Your DashQ guide</strong><small><span class="status-dot"></span> Shopping assistant</small></div><span class="ai-pill">AI ASSISTANT</span></div><div class="chat-body"><div class="assistant-welcome"><span class="welcome-icon">✳</span><div><strong>Hi there. What matters most?</strong><p>Try asking how these picks compare for travel, quiet clicks, or battery life.</p></div></div><div id="chat-messages" class="chat-messages" aria-live="polite"></div></div><div class="prompt-chips"><button type="button" data-prompt="Which one is the best value, and what trade-offs should I know?">Best value?</button><button type="button" data-prompt="Compare the lightest options for travel.">Good for travel?</button><button type="button" data-prompt="Which options offer Bluetooth, and how do they differ?">Bluetooth picks?</button></div><form id="assistant-form" class="chat-input"><input id="assistant-question" maxlength="1200" placeholder="Ask about these demo picks…" aria-label="Ask the AI shopping assistant"><button type="submit" aria-label="Send question">↑</button></form><div id="ai-setup" class="setup-note" hidden>AI setup needed: add your Groq API key as <code>GROQ_API_KEY</code> in the local <code>.env</code> file. No simulated AI answers are shown.</div><div class="chat-foot">AI can make mistakes. Product details here are fictional demo data.</div></div>
+      </div></section>
+  </main>
+  <footer class="footer wrap"><a class="brand" href="/"><span class="brand-mark">d<span>q</span></span><span>dashq</span></a><p>An independent shopping discovery demonstration.<br>Not affiliated with Amazon or any retailer.</p><a href="#results">Back to picks ↑</a></footer>
+  <script type="module" src="/app.js"></script>
+</body></html>

@@ -1,0 +1,20 @@
+export const products = [
+  { id: "swift", category: "mouse", searchTerms: ["wireless", "mouse", "mice"], name: "Northstar Swift Wireless Mouse", brand: "Northstar", price: 1299, rating: 4.4, reviews: 1284, connection: "2.4 GHz USB receiver", battery: "18 months", weight: "82 g", bestFor: "Everyday comfort", color: "#dce9df", sponsored: false },
+  { id: "arc", category: "mouse", searchTerms: ["wireless", "mouse", "mice"], name: "Forma Arc Bluetooth Mouse", brand: "Forma", price: 1899, rating: 4.6, reviews: 842, connection: "Bluetooth + USB receiver", battery: "24 months", weight: "91 g", bestFor: "Multi-device work", color: "#e6e2f5", sponsored: false },
+  { id: "quiet", category: "mouse", searchTerms: ["wireless", "mouse", "mice"], name: "CloudClick Quiet Wireless Mouse", brand: "CloudClick", price: 999, rating: 4.2, reviews: 2160, connection: "2.4 GHz USB receiver", battery: "12 months", weight: "76 g", bestFor: "Quiet shared spaces", color: "#f3e4d8", sponsored: true },
+  { id: "duo", category: "mouse", searchTerms: ["wireless", "mouse", "mice"], name: "Switchback Duo Rechargeable Mouse", brand: "Switchback", price: 2499, rating: 4.5, reviews: 536, connection: "Bluetooth + USB receiver", battery: "USB-C rechargeable", weight: "98 g", bestFor: "Flexible connectivity", color: "#dce8f4", sponsored: false },
+  { id: "motion", category: "mouse", searchTerms: ["wireless", "mouse", "mice"], name: "Pixelpath Motion Ergonomic Mouse", brand: "Pixelpath", price: 1599, rating: 4.3, reviews: 973, connection: "2.4 GHz USB receiver", battery: "16 months", weight: "105 g", bestFor: "Palm grip comfort", color: "#efe1e9", sponsored: false },
+  { id: "mini", category: "mouse", searchTerms: ["wireless", "mouse", "mice"], name: "Daylight Mini Travel Mouse", brand: "Daylight", price: 799, rating: 4.1, reviews: 1488, connection: "Bluetooth", battery: "10 months", weight: "63 g", bestFor: "Compact travel", color: "#f0edda", sponsored: false },
+  { id: "keynest", category: "keyboard", searchTerms: ["keyboard", "keyboards", "wireless", "typing", "desk"], name: "Keynest Compact Wireless Keyboard", brand: "Keynest", price: 2499, rating: 4.5, reviews: 694, connection: "Bluetooth + USB receiver", battery: "Up to 3 months", weight: "420 g", bestFor: "Compact desk setups", color: "#e2e9f3", sponsored: false },
+  { id: "softwave", category: "headphones", searchTerms: ["headphone", "headphones", "wireless", "audio", "listening"], name: "Softwave Studio Wireless Headphones", brand: "Softwave", price: 3299, rating: 4.6, reviews: 1120, connection: "Bluetooth", battery: "Up to 30 hours", weight: "238 g", bestFor: "Everyday listening", color: "#eee0e8", sponsored: false },
+  { id: "roomtone", category: "speaker", searchTerms: ["speaker", "speakers", "bluetooth", "audio", "portable"], name: "Roomtone Pocket Bluetooth Speaker", brand: "Roomtone", price: 1799, rating: 4.3, reviews: 587, connection: "Bluetooth", battery: "Up to 12 hours", weight: "310 g", bestFor: "Portable room audio", color: "#e8e6d8", sponsored: false },
+  { id: "currentkind", category: "charger", searchTerms: ["charger", "chargers", "usb", "usb c", "power"], name: "CurrentKind 45W USB-C Charger", brand: "CurrentKind", price: 1499, rating: 4.4, reviews: 431, connection: "USB-C output · 45 W", battery: "Wall powered", weight: "96 g", bestFor: "Compact device charging", color: "#e2ebe4", sponsored: false },
+  { id: "foldline", category: "laptop accessory", searchTerms: ["laptop", "accessory", "accessories", "stand", "desk"], name: "Foldline Aluminum Laptop Stand", brand: "Foldline", price: 2199, rating: 4.5, reviews: 362, connection: "No power required", battery: "Not powered", weight: "680 g", bestFor: "Elevated desk setups", color: "#e8e3d9", sponsored: false }
+];
+
+export const suggestions = [
+  "wireless mouse for pc", "wireless mouse for laptop office", "wireless mouse rechargeable",
+  "wireless mouse and keyboard combo", "wireless mouse for macbook", "wireless mouse hp",
+  "wireless mouse for mac", "wireless mouse for pc gaming", "wireless mouse bluetooth",
+  "wireless mouse portronics"
+];
